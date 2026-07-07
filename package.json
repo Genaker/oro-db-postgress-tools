@@ -1,0 +1,34 @@
+{
+  "name": "@genaker/oro-db",
+  "version": "1.0.0",
+  "description": "OroCommerce database import & export — preset exclusion rules, config preservation, compression, dry-run",
+  "type": "module",
+  "bin": {
+    "oro-db": "bin/cli.js"
+  },
+  "exports": {
+    "./common": "./lib/common.js",
+    "./import": "./lib/import.js",
+    "./export": "./lib/export.js"
+  },
+  "files": [
+    "bin/",
+    "lib/"
+  ],
+  "scripts": {
+    "test": "node --test test/**/*.test.js",
+    "test:unit": "node --test test/unit/**/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "orocommerce",
+    "postgresql",
+    "database",
+    "import",
+    "export",
+    "devops"
+  ],
+  "license": "MIT"
+}
